@@ -28,7 +28,7 @@
     "@vitejs/plugin-vue": "^6.0.10",
     "@vue/test-utils": "^2.5.1",
     "critters": "^0.0.25",
-    "jsdom": "^30.1.3",
+    "jsdom": "^31.0.1",
     "lefthook": "^2.2.4",
     "oxfmt": "^0.79.0",
     "oxlint": "^1.95.0",
@@ -44,7 +44,7 @@
   "dependencies": {
     "@mdi/js": "^7.4.47",
     "vue": "^3.5.43",
-    "vue-i18n": "^11.4.14",
+    "vue-i18n": "^11.4.22",
     "vue-router": "^5.4.0",
     "vuetify": "^4.3.5"
   }
